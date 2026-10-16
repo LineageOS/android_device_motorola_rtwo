@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5acc76a0_496be312",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-10-16T20:24:54Z",
+      "side": 1,
+      "message": "this works on rtwo, but needs dependency hardware/motorola commit merged first",
+      "revId": "d1c92e2bc27f7396e1c0488eeed678aca649328c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
