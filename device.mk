@@ -28,6 +28,7 @@ $(call inherit-product, device/motorola/sm8550-common/common.mk)
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     LineageSystemUIDevice \
+    MbnOverrideResDevice \
     ProductFrameworksResDevice \
     SettingsResDevice \
     SystemUIResDevice
@@ -63,6 +64,10 @@ PRODUCT_COPY_FILES += \
 
 # LiveDisplay
 $(call soong_config_set_bool,livedisplay_sysfs,enable_af,true)
+
+# MbnOverride
+PRODUCT_PACKAGES += \
+     MbnOverride
 
 # NFC
 PRODUCT_PACKAGES += \
